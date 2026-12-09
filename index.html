@@ -1,21 +1,27 @@
 <!DOCTYPE html>
-<html lang="hu">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>lovajujo – Projektek</title>
+  <title>Zsuzsanna Lovászi – Sport Performance Analyst</title>
   <style>
     :root { --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; }
     * { box-sizing:border-box; }
     body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); }
     main { max-width:900px; margin:0 auto; padding:4rem 1.25rem; }
+    header { margin-bottom:3rem; }
     h1 { font-size:2.2rem; margin:0 0 .5rem; }
-    p.lead { color:var(--muted); margin:0 0 2.5rem; }
+    .subtitle { display:flex; align-items:center; gap:.75rem; color:var(--muted); font-size:1.15rem; }
+    .subtitle a { display:inline-flex; color:var(--accent); transition:color .15s; }
+    .subtitle a:hover { color:var(--text); }
+    .subtitle svg { width:1.5rem; height:1.5rem; fill:currentColor; }
+    h2 { font-size:1.6rem; margin:0 0 1.25rem; }
+    h3 { font-size:1.2rem; margin:0 0 1.25rem; color:var(--muted); font-weight:600; }
+    hr { border:0; border-top:1px solid #334155; margin:3rem 0 2rem; }
     .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:1.25rem; }
     a.card { display:block; background:var(--card); border:1px solid #334155; border-radius:14px; padding:1.5rem; text-decoration:none; color:inherit; transition:transform .15s, border-color .15s; }
     a.card:hover { transform:translateY(-3px); border-color:var(--accent); }
-    .icon { font-size:2rem; }
-    .card h2 { margin:.6rem 0 .4rem; font-size:1.25rem; color:var(--accent); }
+    .card h4 { margin:0 0 .4rem; font-size:1.25rem; color:var(--accent); }
     .card p { margin:0; color:var(--muted); line-height:1.5; }
     footer { margin-top:3rem; color:var(--muted); font-size:.9rem; }
     footer a { color:var(--accent); }
@@ -23,49 +29,51 @@
 </head>
 <body>
   <main>
-    <h1>Projektek</h1>
+    <header>
+      <h1>Zsuzsanna Lovászi</h1>
+      <div class="subtitle">
+        <span>Sport Performance Analyst</span>
+        <a href="https://www.linkedin.com/in/zsuzsanna-lov%C3%A1szi-7a4124278/" aria-label="LinkedIn profile" title="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        </a>
+      </div>
+    </header>
 
+    <h2>Featured</h2>
     <div class="grid">
-
-      <a class="card" href="/football_reports/">
-        <div class="icon">📄</div>
-        <h2>Football Reports</h2>
-        <p>Labdarúgó elemzési riportok PDF-ben (U17).</p>
+      <a class="card" href="/sport-visuals/">
+        <h4>Football data</h4>
+        <p>Football visualisations and reports</p>
       </a>
-      
+
       <a class="card" href="/footballtracker/">
-        <div class="icon">⚽</div>
-        <h2>FootballTracker</h2>
-        <p>Böngészőben futó mérkőzéselemző: eseményrögzítés, labdabirtoklás (PPDA), egyedi kódoló panel, post-match report generator.</p>
+        <h4>FootballTracker</h4>
+        <p>Browser-based match analysis tool: event logging, possession (PPDA), custom coding panel, post-match report generator.</p>
       </a>
+    </div>
 
+    <hr>
+
+    <h3>Other projects</h3>
+    <div class="grid">
       <a class="card" href="/faktor-analizis/">
-        <div class="icon">📈</div>
-        <h2>Faktor-analízis</h2>
-        <p>Faktor-analízis-ábrázoló a Sportteljesítmény-diagnosztika tárgyhoz (Fülöp Tibor).</p>
+        <h4>Faktor-analízis</h4>
+        <p>Sport performance assessment visualiser built for sport performance diagnostics course at HUSS</p>
       </a>
 
       <a class="card" href="/Sobics/">
-        <div class="icon">🎮</div>
-        <h2>Sobics</h2>
-        <p>Böngészős játék – SZTE TTIK Multimédia gyakorlat, 2023 (pre-AI korszak)</p>
+        <h4>Sobics</h4>
+        <p>Browser game – University of Szeged Multimedia course, 2023</p>
       </a>
 
       <a class="card" href="/nagybeadando/">
-        <div class="icon">🚀</div>
-        <h2>Nagybeadandó</h2>
-        <p>SZTE TTIK Számítógépes grafika gyakorlat, 2022 (pre-AI korszak)</p>
-      </a>
-
-      <a class="card" href="/sport-data/">
-        <div class="icon">⚽</div>
-        <h2>Sport Data</h2>
-        <p>Interaktív passztérkép és passzhálózat (StatsBomb nyílt adatok), Streamlit alkalmazásban.</p>
+        <h4>Számítógépes grafika</h4>
+        <p>University of Szeged Computer Graphics course, 2022</p>
       </a>
     </div>
 
     <footer>
-      <a href="https://github.com/lovajujo">GitHub profil</a>
+      <a href="https://github.com/lovajujo">GitHub profile</a>
     </footer>
   </main>
 </body>
